@@ -1,0 +1,46 @@
+.admindb{
+    border: 1px solid white;
+    height: 920px;
+    width: 1090px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+     padding: 15px;
+    position: absolute;
+    bottom: 0px;
+    left: 240px;
+   
+}
+.db1{
+    border: 1px solid rgb(4, 136, 136);
+    height: 100px;
+    width: 120px;
+    padding: 70px 0px 0px 40px;
+    background-color:rgb(4, 136, 136);
+    color:white;
+    border-radius: 20px;
+    
+}
+.db2{
+   border: 1px solid rgb(4, 136, 136);
+    height: 100px;
+    width: 140px;
+    padding: 70px 0px 0px 40px;
+    background-color: rgb(4, 136, 136);
+    color:white;
+    border-radius: 20px;
+}
+.db3{
+    border: 1px solid rgb(4, 136, 136);
+    height: 100px;
+    width: 120px;
+    padding: 70px 0px 0px 40px;
+    background-color:rgb(4, 136, 136);
+    color:white;
+    border-radius: 20px;
+}
+.admindb p{
+    color: white;
+    margin-left: 40px;
+}

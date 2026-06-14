@@ -1,0 +1,41 @@
+.users{
+     height: auto;
+    width: auto;
+    border: 1px solid white;
+    display: flex;
+    flex-direction: column;
+    font-size: x-large;
+    list-style:  none;
+    color: white;
+    background-color:rgb(9, 9, 53);
+    display: inline-block;
+    padding: 9px;
+    color: white;
+}
+.users li{
+    background-color:rgb(9, 9, 53);
+     color:rgb(9, 9, 53);
+     /* text-align: center; */
+}
+
+.users a:hover{
+    background-color: rgb(146, 146, 165);
+    color: white;
+    height: 55px;
+}
+.users a{
+    text-decoration: none;
+    justify-content: flex-start;
+    height: 55px;
+    width: 200px;
+    color: white;
+    border: 1px solid rgb(9, 9, 53);
+    display: block;
+    text-align: justify;
+    color: white;
+    margin: 5px;
+    background-color:rgb(9, 9, 53);
+}
+.users .log{
+    margin-top: 290px;   
+}

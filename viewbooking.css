@@ -1,0 +1,30 @@
+.booking-container {
+  margin-left: 220px;
+  padding: 20px;
+   display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content:center;
+    margin: -549px 0px 0px 200px;
+}
+
+table {
+  width: 80%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: rgb(40, 30, 80);
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}

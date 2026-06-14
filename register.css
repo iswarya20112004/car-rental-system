@@ -1,0 +1,38 @@
+.register{
+    border: 1px solid black;
+    display: inline-flex;
+    flex-direction: column;
+    height: 300px;
+    width: 500px;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+    background-color:rgb(193, 206, 200);
+    /* margin: 150px 500px;
+    padding-bottom: 20px; */
+}
+.register input{
+    border: 1px solid black;
+    width: 280px;
+    height: 28px;
+    color: rgb(48, 42, 42);
+    background-color: rgb(116, 13, 52);
+}
+.register button{
+    
+    width: 200px;
+    height: 30px;
+    background-color: rgb(94, 47, 86);
+    border: 1px solid rgb(58, 32, 50);
+    border-radius: 20px;
+    color: white;
+    
+}
+.containers{
+    background-image: url("./assets/bg2.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center ;
+    padding: 210px 0px 100px 900px;
+    
+}

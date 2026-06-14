@@ -1,0 +1,19 @@
+.user{
+    border: 1px solid black;
+    display: inline-flex;
+    flex-direction: column;
+    height: 300px;
+    width: 300px;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+    background-color:rgb(193, 206, 200);
+    margin: 150px 500px;
+}
+.user input{
+    border: 1px solid black;
+    width: 180px;
+    height: 28px;
+    color: rgb(48, 42, 42);
+    background-color: rgb(116, 13, 52);
+}

@@ -1,0 +1,40 @@
+
+.layout {
+  display: flex;      
+  }
+
+.main-container {
+ display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content:center;
+    margin: -590px 0px 0px 200px;
+}
+
+.selectcar-card {
+  width: 350px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  text-align: center;
+}
+.price {
+  color: blue;
+  font-weight: bold;
+}
+
+.details {
+  color: #555;
+}
+.selectcar-card p{
+  color: rgb(34, 17, 17);
+}
+.back-btn{
+  width: 90px;
+  background-color:black;
+  color: white;
+}
+.selectcar-card h2{
+  color: rgb(82, 7, 29);
+}
